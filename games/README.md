@@ -4,7 +4,7 @@ Exports **publics** Chess.com, en lecture seule. Les PGN contiennent les pseudos
 
 | Fichier | Contenu |
 | --- | --- |
-| `pgn/2026-08.pgn` … `2026-11.pgn` | Échecs standard, blitz et rapide, avec trois en-têtes ajoutés : `TimeClass`, `Rated`, `Rules` |
+| `pgn/2026-08.pgn` … `2026-12.pgn` | Échecs standard, blitz et rapide, avec trois en-têtes ajoutés : `TimeClass`, `Rated`, `Rules` |
 | `index.jsonl` | Une ligne par partie de ces PGN (lien, cadence, résultat, ECO) |
 | `manifest.json` | Ce qui a été écrit, et quand |
 | `source/profile.json` | Profil public au moment du téléchargement |

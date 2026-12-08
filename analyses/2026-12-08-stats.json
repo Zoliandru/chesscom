@@ -1,0 +1,59 @@
+{
+  "window": {
+    "from": "2026-11-20",
+    "to": "2026-12-07T09:36:45+01:00",
+    "timezone": "Europe/Brussels",
+    "games": 39,
+    "blitz_180_2": 37,
+    "rapid_600": 2,
+    "score": 0.487,
+    "colors": {"white": 20, "black": 19},
+    "blitz_rating_start": 1042,
+    "blitz_rating_end": 1027
+  },
+  "detector_same_as_2026_11_19": {
+    "note": "Perte nette après la meilleure capture adverse et la meilleure reprise. Même fonction que le bilan du 19 novembre. Ce compteur inclut des coups que le moteur accepte.",
+    "net_loss_ge_2": 37,
+    "net_loss_ge_2_per_game": 0.95,
+    "full_piece_ge_3": 20,
+    "full_piece_per_game": 0.51,
+    "with_at_least_20s": 36,
+    "low_clock": 1,
+    "phases": {"milieu": 25, "ouverture": 10, "finale": 2},
+    "first_piece_opponent": {"games": 17, "score": 0.235},
+    "first_piece_us": {"games": 18, "score": 0.722},
+    "baseline_2026_11_19": {
+      "net_loss_ge_2_per_game": 0.59,
+      "full_piece_per_game": 0.38,
+      "first_piece_opponent_score": 0.24,
+      "first_piece_us_score": 0.84
+    }
+  },
+  "engine": {
+    "name": "Stockfish 16",
+    "depth": 10,
+    "scope": "37 blitz 180+2, tous les coups de Zoliandru",
+    "kept_if": "perte d'au moins 200 centipions, évaluation avant le coup supérieure à -250",
+    "moves": 79,
+    "games": 31,
+    "with_at_least_20s": 76,
+    "phases": {"milieu": 53, "ouverture": 21, "finale": 5},
+    "also_net_loss_ge_2": 11,
+    "also_net_loss_ge_3": 6
+  },
+  "days": {
+    "2026-11-20": {"games": 6, "score": 0.5},
+    "2026-11-22": {"games": 1, "score": 1.0, "note": "rapide 10+0"},
+    "2026-11-23": {"games": 2, "score": 0.5},
+    "2026-11-24": {"games": 3, "score": 0.0, "note": "dont un rapide 10+0"},
+    "2026-11-28": {"games": 3, "score": 0.67},
+    "2026-11-29": {"games": 1, "score": 1.0},
+    "2026-11-30": {"games": 3, "score": 0.33},
+    "2026-12-01": {"games": 2, "score": 1.0},
+    "2026-12-02": {"games": 5, "score": 0.0},
+    "2026-12-03": {"games": 1, "score": 0.0},
+    "2026-12-04": {"games": 3, "score": 0.67},
+    "2026-12-06": {"games": 6, "score": 0.67},
+    "2026-12-07": {"games": 3, "score": 0.67}
+  }
+}
