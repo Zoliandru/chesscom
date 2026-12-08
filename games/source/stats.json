@@ -20,18 +20,18 @@
   },
   "chess_rapid": {
     "last": {
-      "rating": 928,
-      "date": 1793180576,
-      "rd": 109
+      "rating": 933,
+      "date": 1795555122,
+      "rd": 135
     },
     "best": {
-      "rating": 930,
-      "date": 1713993332,
+      "rating": 989,
+      "date": 1795374125,
       "game": "https://www.chess.com/game/live/107555088959"
     },
     "record": {
-      "win": 122,
-      "loss": 92,
+      "win": 123,
+      "loss": 93,
       "draw": 6
     }
   },
@@ -54,9 +54,9 @@
   },
   "chess_blitz": {
     "last": {
-      "rating": 1034,
-      "date": 1794957879,
-      "rd": 31
+      "rating": 1027,
+      "date": 1796632605,
+      "rd": 34
     },
     "best": {
       "rating": 1167,
@@ -64,8 +64,8 @@
       "game": "https://www.chess.com/game/live/173733918278"
     },
     "record": {
-      "win": 2558,
-      "loss": 2499,
+      "win": 2576,
+      "loss": 2518,
       "draw": 137
     }
   },

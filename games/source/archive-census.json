@@ -1,6 +1,6 @@
 {
   "username": "zoliandru",
-  "fetched_at": "2026-11-19T11:39:41+01:00",
+  "fetched_at": "2026-12-08T08:25:37+01:00",
   "timezone": "Europe/Brussels",
   "api": "https://api.chess.com/pub/player/zoliandru",
   "note": "Instantané public en lecture seule. Aucun secret.",
@@ -840,38 +840,49 @@
       "month": "2026/10"
     },
     {
-      "games": 43,
+      "games": 62,
       "by_time_class": {
-        "blitz": 43
+        "blitz": 60,
+        "rapid": 2
       },
       "by_rules": {
-        "chess": 43
+        "chess": 62
       },
       "by_time_control": {
-        "180+2": 43
+        "180+2": 60,
+        "600": 2
       },
       "by_class_rules": {
-        "blitz|chess": 43
+        "blitz|chess": 60,
+        "rapid|chess": 2
       },
       "month": "2026/11"
+    },
+    {
+      "games": 20,
+      "by_time_class": {
+        "blitz": 20
+      },
+      "by_rules": {
+        "chess": 20
+      },
+      "by_time_control": {
+        "180+2": 20
+      },
+      "by_class_rules": {
+        "blitz|chess": 20
+      },
+      "month": "2026/12"
     }
   ],
   "pgn_written": {
-    "2026/08": {
-      "file": "games/pgn/2026-08.pgn",
-      "games": 316
-    },
-    "2026/09": {
-      "file": "games/pgn/2026-09.pgn",
-      "games": 251
-    },
-    "2026/10": {
-      "file": "games/pgn/2026-10.pgn",
-      "games": 196
-    },
     "2026/11": {
       "file": "games/pgn/2026-11.pgn",
-      "games": 43
+      "games": 62
+    },
+    "2026/12": {
+      "file": "games/pgn/2026-12.pgn",
+      "games": 20
     }
   },
   "census_complete": true
